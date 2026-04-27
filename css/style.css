@@ -1,0 +1,64 @@
+header{
+    text-align: center;
+}
+nav li{
+    display: inline;
+    padding: 60px;
+    font-size: 25px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+main{
+    color: black;
+}
+
+
+.welcome1{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+.welcome{
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.sobremi{
+    padding: 30px;
+}
+
+p{
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.welcome h1, .sobremi h2{
+    color: black;
+}
+
+.trabajos img{
+    width: 225px;
+    float: left;
+    margin-right: 30px;
+}
+
+.trabajos{
+    overflow: auto;
+    margin-bottom: 30px;
+}
